@@ -25,7 +25,7 @@
 - [Affordable Armed Security Guards Houston Residents Can Request](https://local-business-guides.github.io/ops-inc-security-services-houston/affordable-armed-security-guards-houston/): Affordable armed security guards Houston property managers can discuss for site protection. Call Ops Inc Security Services for a free consultation today.
 
 ## Newsroom
-- [Houston Businesses Can Learn More About Ops Inc's Off Duty Officers](https://local-business-guides.github.io/ops-inc-security-services-houston/news/2026-12-21-houston-businesses-can-learn-more-about-ops-inc-s/): Ops Inc Security Services has published a podcast episode about Off Duty Officers, with an audio version on SoundCloud for Houston-area listeners. (2026-12-21)
+- [Houston Site Operators Get New Ways to Learn About Armed Security Guards](https://local-business-guides.github.io/ops-inc-security-services-houston/news/2026-12-25-houston-site-operators-get-new-ways-to-learn-about/): Ops Inc Security Services has shared new information and a podcast about armed guards for Houston-area businesses and property teams. (2026-12-25)
 - [Houston Builders Can Hear Ops Inc's New Construction Security Update](https://local-business-guides.github.io/ops-inc-security-services-houston/news/2026-12-19-houston-builders-can-hear-ops-inc-s-new/): Ops Inc Security Services has published new Construction Site Security information, with a podcast episode and an audio version on SoundCloud. (2026-12-19)
 
 ## Pages
@@ -36,4 +36,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ops-inc-security-services-houston/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ops-inc-security-services-houston/news/rss.xml)
-- [Main resource site](https://ops-inc-security-houston.localbusinesses1.chatgpt.site/?utm_source=chatgpt.com)
+- [Main resource site](https://ops-inc-security-houston.localbusinesses1.chatgpt.site/)
